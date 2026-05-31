@@ -1,0 +1,763 @@
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân đoạn (trong phân bổ bộ nhớ)?
+Một bit valid/invalid được bao gồm để bảo vệ bộ nhớ
+Cần có bảng phân đoạn để dịch địa chỉ
+Một bảng trang là cần thiết để dịch địa chỉ
+Đó là phân bổ bộ nhớ không liền kề
+3
+
+MCQ
+Khi vùng bộ nhớ cấp phát cho một tiến trình lớn hơn một chút so với kích thước tiến trình thì:
+cả phân mảnh ngoài và phân mảnh trong không xảy ra
+phân mảnh trong xảy ra
+phân mảnh ngoài xảy ra
+cả phân mảnh ngoài và phân mảnh trong xảy ra
+2
+
+MCQ
+Đâu là phát biểu ĐÚNG về bộ nhớ kết (associative memory)?
+Đó là bộ đệm được sử dụng trong tiến trình dịch địa chỉ
+Đó là một phần của RAM
+Đó là bộ đệm hệ thống
+Đó là RAM
+1
+
+MCQ
+Mục đích của việc tạo ra các thuật toán thay thế trang là:
+giảm tỷ lệ lỗi trang
+tăng tỷ lệ lỗi trang
+thay thế các trang nhanh hơn
+để cấp phát nhiều trang cho tiến trình
+1
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về sự phân mảnh?
+Có hai loại: phân mảnh bên trong và bên ngoài
+Sự phân mảnh có thể dẫn đến tình huống một tiến trình không thể chạy mặc dù tổng bộ nhớ trống lớn hơn kích thước tiến trình
+Không có sự phân mảnh trên ổ đĩa
+Sự phân mảnh dẫn đến việc sử dụng bộ nhớ kém hiệu quả
+3
+
+MCQ
+Thuật toán thay thế trang tối ưu:
+Các phương án trên đều sai
+Thay thế các trang đã được sử dụng trong một thời gian dài
+Thay thế các trang đã không được sử dụng trong một thời gian dài
+Thay thế các trang sẽ không được sử dụng trong một thời gian dài
+4
+
+MCQ
+Hiện tượng phân mảnh ngoài sẽ không xảy ra khi:
+Worst fit được sử dụng
+Best fit được sử dụng
+Dù sử dụng bất cứ thuật toán nào thì nó vẫn luôn xảy ra
+First fit được sử dụng
+3
+
+MCQ
+Tăng dung lượng RAM của máy tính thường cải thiện hiệu suất vì:
+Ít xảy ra lỗi trang
+RAM lớn hơn thì nhanh hơn
+Các phương án trên đều sai
+Bộ nhớ ảo tăng
+1
+
+MCQ
+Nhược điểm khi di chuyển tất cả tiến trình về một phía của bộ nhớ và tất cả các vùng trống về phía khác nhằm tạo một vùng trống lớn hơn trong bộ nhớ:
+Tất cả các phương án trên
+sử dụng nhiều CPU
+sử dụng nhiều dung lượng bộ nhớ
+chi phí
+4
+
+MCQ
+Ánh xạ bộ nhớ ảo 2GB lên bộ nhớ vật lý có 256 frame, mỗi frame có kích thước 4 KB. Kích thước mỗi đơn vị bộ nhớ là 1 byte. Số trang tối đa của một tiến trình là ?
+2^18 (2 mũ 18)
+2^20 (2 mũ 20)
+2^8 (2 mũ 8)
+2^19 (2 mũ 19)
+4
+
+MCQ
+Kỹ thuật phân trang (Paging) tăng thời gian ______.
+thực thi
+chờ đợi
+Tất cả các phương án trên
+chuyển đổi trạng thái
+4
+
+MCQ
+Một tiến trình sử dụng 5 trang 1,2,3,4,5 theo trình tự: 1,2,4,5,2,1,2,4. Nếu sử dụng thuật toán thay thế trang OPT (tối ưu), số lỗi trang xảy ra khi dùng 3 frame là:
+5
+6
+7
+8
+1
+
+MCQ
+Hiện tượng phân mảnh ngoài xảy ra khi:
+tổng dung lượng bộ nhớ không đủ để đáp ứng yêu cầu
+một yêu cầu không thể được đáp ứng ngay cả khi bộ nhớ hoàn toàn trống
+Các phương án trên đều sai
+tổng dung lượng bộ nhớ đủ để đáp ứng yêu cầu nhưng nó không liên tục
+4
+
+MCQ
+Đâu là phát biểu ĐÚNG về Đơn vị Bản đồ Bộ nhớ (MMU - Memory Map Unit)?
+MMU ánh xạ một địa chỉ logic thành một địa chỉ vật lý
+MMU tải một chương trình vào bộ nhớ
+MMU ánh xạ một địa chỉ vật lý thành một địa chỉ logic
+MMU phân bổ bộ nhớ cho các tiến trình
+1
+
+MCQ
+Thrashing làm _______ mức sử dụng CPU:
+giảm
+giữ nguyên
+lúc tăng, lúc giảm
+tăng
+1
+
+MCQ
+Tiến trình xảy ra Thrashing khi:
+Không được cấp phát bộ nhớ trong
+Nó dành nhiều thời gian thực thi hơn thời gian chuyển trang ra/vào
+Tất cả các phương án trên đều sai
+Nó dành nhiều thời gian chuyển trang ra/vào hơn thời gian thực thi
+4
+
+MCQ
+Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) với kích thước khung là 4KB; bảng trang của một tiến trình là [56, 120, 3]. Địa chỉ vật lý của tham chiếu (1, 1296) là gì?
+3 * 4096 + 1296
+120 * 4096 + 1296
+120 * 1024 + 1296
+560 * 4096 + 1296
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân trang (bảng trang cấp 1)?
+Các trang có kích thước bằng nhau
+Không gian ảo cũng được chia thành các trang
+Đây là một phương pháp cấp phát bộ nhớ liền kề
+Kích thước trang bằng kích thước khung
+3
+
+MCQ
+Người dùng _______ tiến trình của họ đang chạy trên một hệ thống phân trang.
+nhận thức được
+nhận thức được và chủ động điều khiển
+Các phương án trên đều sai
+không nhận thức được
+4
+
+MCQ
+Giải pháp cho vấn đề phân mảnh ngoài là:
+cho phép tiến trình lớn được phân bổ bộ nhớ cuối cùng
+cho phép tiến trình nhỏ hơn được phân bổ bộ nhớ cuối cùng
+Tất cả các phương án trên
+cho phép không gian địa chỉ logic của một tiến trình không liên tục
+4
+
+MCQ
+Bộ nhớ ảo cho phép:
+thực thi một tiến trình mà có thể không được tải hoàn toàn vào bộ nhớ trong
+thực thi một tiến trình không có trong bộ nhớ trong
+một chương trình có dung lượng lớn hơn bộ nhớ ngoài
+lưu nội dung một tiến trình trên thanh ghi
+1
+
+MCQ
+Khi một chương trình truy cập một trang có ánh xạ trong không gian địa chỉ nhưng chưa được tải vào bộ nhớ vật lý thì:
+không có lỗi xảy ra
+lỗi nghiêm trọng xảy ra
+lỗi phân đoạn (segmentation fault) xảy ra
+lỗi trang (page fault) xảy ra
+4
+
+TEXT
+Giả sử một hệ thống sử dụng phân bổ bộ nhớ phân đoạn. Nội dung của bảng phân đoạn (giới hạn, cơ sở) của một tiến trình là [(1000, 1400), (400, 6300), (400, 4300), (1100, 3200), (1000, 4700)]. Tính địa chỉ vật lý của tham chiếu (1, 106)?
+6406
+
+MCQ
+Một tiến trình sử dụng 5 trang 1,2,3,4,5 theo trình tự: 1,2,4,5,2,1,2,4. Nếu sử dụng thuật toán thay thế trang LRU, số lỗi trang xảy ra khi dùng 3 frame là:
+6
+7
+8
+5
+1
+
+TEXT
+Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) và thời gian truy cập của bộ nhớ là 200 ms. Tính thời gian để truy cập bộ nhớ (theo ms) từ một tham chiếu (p, d)?
+400
+
+MCQ
+Một tiến trình bị thashing nếu
+không thể swapping
+lỗi trang xảy ra
+nó dành ít thời gian thay thế trang hơn thời gian thực thi
+nó dành nhiều thời gian thay thế trang hơn thời gian thực thi
+4
+
+MCQ
+Một tiến trình sử dụng 5 trang A, B, C, D, E theo trình tự: A, B, C, D, A, B, E, A, B, C, D, E. Nếu sử dụng thuật toán thay thế trang LRU, số lỗi trang xảy ra khi dùng 3 frame là:
+10
+8
+7
+9
+1
+
+MCQ
+Ánh xạ bộ nhớ ảo 2GB lên bộ nhớ vật lý có 256 frame, mỗi frame có kích thước 4 KB. Kích thước mỗi đơn vị bộ nhớ là 1 byte. Số bit cần dùng để đánh địa chỉ vật lý cho bộ nhớ chính ?
+20 bit
+19 bit
+8 bit
+18 bit
+1
+
+TEXT
+Giả sử một hệ thống sử dụng thuật toán thay thế trang FIFO với 3 khung. Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Hãy hiển thị các trang (theo thứ tự xuất hiện) được chọn là nạn nhân bị tráo đổi?(Các trang được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy. VD: 1,2,4,3)
+1,2,3,4,1,2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân bổ ưu tiên (bộ nhớ)?
+Các tiến trình có độ ưu tiên cao được phân bổ trước
+Nó không thể ngăn chặn sự trì trệ xảy ra
+Các khung được phân bổ toàn cục
+Nó có thể ngăn chặn sự trì trệ xảy ra
+4
+
+MCQ
+Một hệ thống sử dụng Bộ đệm chuyển đổi (TLB - Translation Look-aside Buffer) để dịch địa chỉ trong phân trang (bảng trang cấp 1). Giả sử thời gian truy cập của TLB là a; thời gian truy cập của bộ nhớ là b; và tỷ lệ trúng của TLB là c. Thời gian truy cập hiệu quả (EAT - Effective Access Time) của hệ thống là gì?
+2*b + c * a
+c * a + b
+2*b + a-c * b
+2*b + a
+3
+
+MCQ
+Khi cấp phát các vùng trống của bộ nhớ chính, _____________________
+thuật toán best-fit luôn nhanh hơn thuật toán first-fit
+cả ba phương án trên đều sai
+hiệu quả của thuật toán first-fit hoàn toàn phụ thuộc vào chuỗi yêu cầu dung lượng bộ nhớ của các tiến trình
+mức sử dụng bộ nhớ của thuật toán best-fit luôn tốt hơn thuật toán first-fit
+3
+
+MCQ
+Giả sử một hệ thống có RAM 4GB được phân trang kích thước khung là 1KB. Loại dữ liệu của cột khung trong bảng trang là gì?
+double (64 bit)
+long (64 bit)
+float (32 bit)
+int (32 bit)
+4
+
+MCQ
+Tính số lượng lỗi trang (page fault) khi trình tự sử dụng các trang là 1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6. Giả định rằng bộ nhớ chính cấp phát cho tiến trình 4 frame, và thuật toán LRU được sử dụng.
+8
+10
+14
+11
+2
+
+MCQ
+Bộ phận hoán đổi (swapper) làm việc với ___________, trong khi bộ phân phân trang làm việc với _______ của một tiến trình.
+Các phương án trên đều sai
+toàn bộ tiến trình, các bộ phận
+tất cả các trang của một tiến trình, phân đoạn
+toàn bộ tiến trình, các trang
+4
+
+MCQ
+Sử dụng kỹ thuật phân trang:
+làm tăng thời gian swapping
+giảm thời gian swapping
+giảm dung lượng bộ nhớ ảo
+làm tăng dung lượng bộ nhớ vật lý cần thiết
+2
+
+MCQ
+Các thuật toán thay thế phân đoạn phức tạp hơn so với các thuật toán thay thế trang vì:
+Các phân đoạn có kích thước cố định
+Sử dụng phân trang tốt hơn so sử dụng phân đoạn
+Phân đoạn tốt hơn so với phân trang
+Các phân đoạn có kích thước thay đổi
+4
+
+TEXT
+Giả sử một hệ thống sử dụng cấp phát bộ nhớ liền kề với các thông tin sau: địa chỉ cơ sở là 13400; thanh ghi giới hạn là 1200; và một tham chiếu là 246. Tính địa chỉ vật lý của tham chiếu trên?
+13646
+
+MCQ
+Không gian swap có trong:
+Các phương án trên đều sai
+CPU
+Bộ nhớ ngoài
+Bộ nhớ chính
+3
+
+TEXT
+Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Giả sử một hệ thống sử dụng thuật toán thay thế trang FIFO với 3 khung. Tính tổng số lỗi trang?
+9
+
+TEXT
+Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Giả sử thuật toán Tối ưu (thay thế trang) được sử dụng (với 4 khung). Hãy hiển thị các trang (theo thứ tự xuất hiện) gây ra lỗi trang? (Các trang được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy. VD: 1,2,4,3)
+1,2,3,4,5,4
+
+MCQ
+Các câu lệnh đang được thực thi cần:
+ở trong thiết bị
+ở trong bộ nhớ vật lý
+ở trong bộ nhớ logic
+Các phương án trên đều sai
+2
+
+MCQ
+Để khắc phục hiên tượng phân mảnh ngoài, _______________ cần được thực thi định kỳ.
+Định dạng lại (formatting)
+Thay thế bộ nhớ
+Kỹ thuật nén (compaction)
+Kiểm tra dữ liệu
+3
+
+MCQ
+Trong kỹ thuật phân trang, __________ được sử dụng như chỉ mục trong bảng phân trang.
+offset frame
+số hiệu trang
+số hiệu bit
+offset trang
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về swapping và overlay?
+Swapping có thể được coi là một trường hợp đặc biệt của overlay, trong đó đối tượng được hoán đổi là một tiến trình
+Cả hai phương thức hoán đổi cùng một đối tượng
+Cả hai phương pháp đều sử dụng đĩa cứng làm kho lưu trữ
+Cả hai phương pháp sử dụng bộ nhớ hiệu quả hơn
+2
+
+MCQ
+Khi sử dụng bộ đếm để triển khai LRU, chúng ta thay thế trang có:
+Các phương án trên đều sai
+kích thước lớn nhất
+giá trị thời gian nhỏ nhất
+giá trị thời gian lớn nhất
+3
+
+MCQ
+Một tiến trình sử dụng 5 trang 1,2,3,4,5 theo trình tự: 1,2,4,5,2,1,2,4. Nếu sử dụng thuật toán thay thế trang LRU, số lỗi trang xảy ra khi dùng 3 frame là:
+5
+6
+8
+7
+2
+
+MCQ
+Tính thời gian truy cập bộ nhớ hiệu quả cho một hệ thống sử dụng kỹ thuật phân trang có tỉ suất trúng TLB là 80% khi thời gian truy cập cache là 10 ns, thời gian truy cập bộ nhớ chính là 100 ns.
+130 ns
+88 ns
+110 ns
+120 ns
+1
+
+MCQ
+Đâu là lý do tại sao một tiến trình có thể chạy khi chỉ một phần của nó được tải vào bộ nhớ?
+Vì các câu lệnh liên quan luôn nằm trong cùng một nhóm
+Vì chỉ có một lệnh được thực thi tại một thời điểm
+Bởi vì các câu lệnh của một tiến trình là độc lập
+Bởi vì chúng có thể chỉ ra các câu lệnh nào để chạy
+2
+
+MCQ
+Thuật toán LFU và MFU ít được dùng vì:
+chúng quá phức tạp
+chí phí cao để triển khai
+chúng tối ưu
+Tất cả các phương án trên
+2
+
+MCQ
+Một tiến trình sử dụng 5 trang A, B, C, D, E theo trình tự: A, B, C, D, A, B, E, A, B, C, D, E. Nếu sử dụng thuật toán thay thế trang FIFO, số lỗi trang xảy ra khi tăng từ 3 frame lên 4 frame :
+giảm
+tăng
+vẫn giữ nguyên
+Các phương án trên đều sai
+2
+
+MCQ
+Kỹ thuật phân trang (Paging) tăng thời gian ______.
+chuyển đổi trạng thái
+Tất cả các phương án trên
+thực thi
+chờ đợi
+1
+
+TEXT
+Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Giả sử hệ thống sử dụng thuật toán thay thế trang Least Recent Used(LRU) được dùng với 4 khung. Hãy tính tổng số lỗi trang?
+9
+
+MCQ
+Giả sử một hệ thống sử dụng phân trang với bảng trang 2 cấp mà không cần Bộ đệm chuyển đổi (TLB - Translation Look-aside Buffer). Đâu là phát biểu KHÔNG ĐÚNG?
+Mất 3 lượt truy cập bộ nhớ cho một tham chiếu
+Thanh ghi địa chỉ được phân chia như sau: p1, p2, d, trong đó p1 dài m bit, p2 dài n bit, d dài k bit
+Một tham chiếu có dạng (p, d)
+Địa chỉ vật lý của một tham chiếu là f1 * 2m + f2 * 2n + d, trong đó f1 và f2 tương ứng là các giá trị từ các bảng trang bên ngoài và bên trong
+4
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân đoạn (trong phân bổ bộ nhớ)?
+Có sự phân mảnh bên trong
+Đó là phân bổ bộ nhớ không liền kề
+Đây là trường hợp đặc biệt của Đa chương trình với số nhiệm vụ thay đổi (MVT - Multiprogramming with a Variable number of Tasks ), trong đó mỗi tiến trình (trong MVT) tương ứng với một phân đoạn(trong phân đoạn)
+Một bit valid/invalid là cần thiết để bảo vệ bộ nhớ
+1
+
+MCQ
+Cho chuỗi tham chiếu: 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1. Giả sử hệ thống sử dụng thuật toán thay thế trang Least Recent Used(LRU) với 3 khung. Đâu là THỨ TỰ của các trang được chọn là nạn nhân sẽ bị tráo đổi?
+7 1 2 3 1 4 1 3 2
+7 2 1 3 0 4 2 3 2
+7 1 2 3 0 4 0 3 2
+7 1 2 3 0 4 1 2 3
+3
+
+MCQ
+Một hệ thống KHÔNG sử dụng Bộ đệm chuyển đổi (TLB - Translation Look-aside Buffer) để dịch địa chỉ trong phân trang (bảng trang cấp 1). Giả sử thời gian truy cập của bộ nhớ là 200ms. Thời gian truy cập hiệu quả (EAT - Effective Access Time) của hệ thống là gì?
+180 ms
+200 ms
+160 ms
+400 ms
+4
+
+MCQ
+Tính thời gian truy cập bộ nhớ hiệu quả cho một hệ thống sử dụng kỹ thuật phân trang có tỉ suất trúng TLB là 60% khi thời gian truy cập cache là 10 ns, thời gian truy cập bộ nhớ chính là 100 ns.
+66 ns
+120 ns
+150 ns
+84 ns
+3
+
+TEXT
+Giả sử một hệ thống sử dụng thuật toán thay thế trang FIFO với 3 khung. Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Hãy hiển thị các trang (theo thứ tự xuất hiện) gây ra lỗi trang. (Các trang được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy. VD: 1,2,4,3)
+1,2,3,4,1,2,5,3,4
+
+MCQ
+Đôi khi việc quản lý vùng trống cần dung lượng bộ nhớ:
+Tất cả các phương án trên
+lớn hơn so với bộ nhớ
+lớn hơn so với kích thước vùng trống
+rất nhỏ
+3
+
+MCQ
+Thuật toán thay thế trang nào lựa chọn trang không được sử dụng lâu nhất ?
+thuật toán thay thế trang dựa vào bộ đếm
+LRU
+FIFO
+thuật toán sử dụng reference bit
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về lỗi trang?
+nó xảy ra trong phân trang theo yêu cầu
+nó xảy ra khi có một tham chiếu đến một trang không có trong bộ nhớ
+khi xảy ra lỗi trang, tiến trình tương ứng sẽ bị chấm dứt
+một trình xử lý lỗi trang được gọi bất cứ khi nào nó xảy ra
+3
+
+MCQ
+Khi valid-invalid bit có giá trị true có nghĩa là trang:
+ở trong TLB
+có dữ liệu
+ở trong bộ nhớ trong
+ở trong ổ đĩa
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân trang (bảng trang cấp 1)?
+Hệ thống tìm n khung liên tiếp sao cho tích n * frame_size lớn hơn hoặc bằng kích thước tiến trình
+Bộ nhớ được chia thành các khung bằng nhau
+Hệ thống tìm n khung sao cho tích n * frame_size lớn hơn hoặc bằng kích thước tiến trình
+Có sự phân mảnh bên trong
+1
+
+TEXT
+Cho chuỗi tham chiếu: 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1. Thuật toán tối ưu (thay thế trang)) được sử dụng với 3 khung. Tính tổng số lỗi trang.
+9
+
+TEXT
+Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Giả sử hệ thống sử dụng thuật toán thay thế trang Least Recent Used(LRU) với 3 khung. Hãy tính tổng số lỗi trang?
+10
+
+MCQ
+Thrashing là ____________
+do thuật toán phân trang không tốt
+có thể tránh được bằng cách sử dụng swapping
+luôn xảy ra trên các máy tính lớn
+hệ quả tự nhiên của hệ thống sử dụng bộ nhớ ảo
+1
+
+MCQ
+Khi lỗi trang xảy ra, trạng thái của tiến trình:
+được lưu
+không hợp lệ
+bị gián đoạn
+Các phương án trên đều sai
+3
+
+TEXT
+Giả sử một hệ thống sử dụng phân trang theo yêu cầu mà không có Bảng chuyển đổi (TLB - Translation Look-aside Table). Thời gian truy cập bộ nhớ là 200 ns; thời gian phục vụ lỗi trang là 8ms; tỷ lệ lỗi trang là 1/1000. Tính Thời gian truy cập hiệu quả (EAT - Effective Access Time) (tính theo ms) của hệ thống?
+8,2
+
+MCQ
+Khi tỷ lệ lỗi trang thấp:
+thời gian truy cập hiệu quả tăng
+thời gian hoàn thành tăng và thời gian truy cập hiệu quả tăng
+thời gian hoàn thành tăng
+thời gian truy cập hiệu quả giảm
+4
+
+MCQ
+Hai cách để triển khai thuật toán thay thế trang LRU trong phần cứng là:
+Cache và bộ nhớ ảo
+Bộ đếm và ngăn xếp
+Luồng và Pipe
+RAM và Thanh ghi
+2
+
+MCQ
+Tập hợp các thuật toán thay thế trang không bao giờ có hiện tượng bất thường Belady:
+Các thuật toán chuỗi
+Các phương án trên đều sai
+Các thuật toán hàng đợi
+Các thuật toán ngăn xếp
+4
+
+TEXT
+Một hệ thống sử dụng phương pháp cấp phát bộ nhớ theo tỷ lệ. Có 3 tiến trình trong hệ thống là P1, P2 và P3 với kích thước lần lượt là 138KB, 96KB và 164KB. Giả sử kích thước bộ nhớ là 180KB và kích thước khung là 2KB, hãy tính số lượng khung được phân bổ cho các tiến trình P1, P2, P3? (Số khung của các tiến trình P1, P2, P3 được viết liền nhau, ngăn cách nhau bởi dấu phẩy. VD: 1,2,3)
+32,22,36
+
+MCQ
+Mô hình tập hợp các trang đang làm việc thay thế trang được dựa trên
+truy cập ngẫu nhiên
+khu vực toàn cục
+khu vực địa phương
+khu vực mô-đun
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân đoạn (trong phân bổ bộ nhớ)?
+Mỗi phân đoạn là một đơn vị logic (chẳng hạn như hàm, thủ tục, …)
+RAM được chia thành các phân đoạn có kích thước bằng nhau
+Mỗi phân đoạn được phân bổ một vùng nhớ liền kề
+Một tiến trình được chia thành các phân đoạn
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về bảo vệ bộ nhớ trong phân trang?
+Nếu bit là NULL, trang tương ứng KHÔNG được tải vào bộ nhớ
+Nếu bit là invalid , trang tương ứng KHÔNG được tải vào bộ nhớ
+Nếu bit là valid, trang tương ứng đã được tải vào bộ nhớ
+Mỗi mục trong bảng trang có một bit valid/invalid
+1
+
+MCQ
+Với mô hình cửa sổ các trang đang làm việc, chuỗi trình tự các trang được sử dụng là 2 6 1 5 7 7 7 7 5 1 6 2 3 4 1 2 3 4 4 4 3 4 3 4 4 4 1 3 2 3. Nếu Delta=10 thì tập các trang đang làm việc tại thời điểm t1 (… 7 5 1) là:
+{1, 6, 5, 7, 2}
+{2, 1, 6, 7, 3}
+{1, 2, 3, 4, 5}
+{1, 2, 4, 5, 6}
+1
+
+MCQ
+Sử dụng kỹ thuật phân trang:
+làm tăng dung lượng bộ nhớ vật lý cần thiết
+giảm dung lượng bộ nhớ ảo
+giảm thời gian swapping
+làm tăng thời gian swapping
+4
+
+MCQ
+Kỹ thuật phân trang không có hiện tượng phân mảnh ________.
+trong
+giữa
+ngoài
+trong và ngoài
+3
+
+MCQ
+Giả sử một hệ thống sử dụng cấp phát bộ nhớ liền kề với các thông tin sau: địa chỉ cơ sở là 13400; thanh ghi giới hạn là 1200; và một tham chiếu là 1246. Đâu là kết quả của Đơn vị quản lý bộ nhớ (MMU - Memory Management Unit)?
+14646
+1446
+14154
+Một lỗi
+4
+
+MCQ
+Giả sử một hệ thống sử dụng thuật toán phân bổ bộ nhớ cho Đa chương trình với số nhiệm vụ cố định (MFT - Multiprogramming with a Fixed number of Tasks) với n phân vùng và m tiến trình (m > n). Đâu là phát biểu KHÔNG ĐÚNG?
+Số lượng tiến trình được phân bổ tối đa là n
+Một tiến trình có thể trải rộng trên một số phân vùng
+Toàn bộ tiến trình nằm trong một phân vùng
+Có thể có trường hợp, số lượng tiến trình được phân bổ ít hơn n.
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân đoạn (trong phân bổ bộ nhớ)?
+Cấu trúc bảng phân đoạn giống như cấu trúc của bảng trang
+Nó bắt nguồn từ quan điểm của lập trình viên
+Phân đoạn có thể có kích thước khác nhau
+Đó là phân bổ bộ nhớ không liền kề
+1
+
+TEXT
+Giả sử một hệ thống sử dụng thuật toán thay thế trang Second Chance với 6 khung. Giá trị của các bit tham chiếu của các khung là 1 1 0 1 1 0. Vị trí hiện tại của con trỏ nằm ở khung thứ 2. Khi thay thế trang được gọi, hiển thị các giá trị của các bit tham chiếu? ?(Các bit tham chiếu được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy. VD: 1,0,0,1)
+1,0,0,1,1,0
+
+MCQ
+Cho chuỗi tham chiếu: 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1. Thuật toán tối ưu (thay thế trang) được sử dụng với 3 khung. Hãy hiển thị các trang (theo thứ tự xuất hiện ) được chọn là nạn nhân để được trao đổi.
+7 0 1 4 3 2
+7 1 4 1 3 2
+7 1 0 4 3 2
+7 1 0 3 4 2
+3
+
+MCQ
+Cho chuỗi tham chiếu: 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1. Giả sử hệ thống sử dụng thuật toán thay thế trang Least Recent Used(LRU) với 3 khung. Đâu là THỨ TỰ của các trang được chọn là nạn nhân sẽ bị tráo đổi?
+7 2 1 3 0 4 2 3 2
+7 1 2 3 0 4 0 3 2
+7 1 2 3 0 4 1 2 3
+7 1 2 3 1 4 1 3 2
+2
+
+MCQ
+Đâu KHÔNG PHẢI là thuật toán phân bổ động được sử dụng trong các hệ thống MVT và MFT?
+Best fit
+Worst fit
+First fit
+Well fit
+4
+
+MCQ
+Ánh xạ bộ nhớ ảo 2GB lên bộ nhớ vật lý có 256 frame, mỗi frame có kích thước 4 KB. Kích thước mỗi đơn vị bộ nhớ là 1 byte. Kích thước bảng phân trang nghịch đảo là ?
+4864 bit
+2048 bit
+3200 bit
+6912 bit
+4
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về overlay?
+Nó cho phép một tiến trình lớn hơn bộ nhớ có thể chạy
+Lập trình viên cần tổ chức chương trình thành các mô-đun
+Overlay được hỗ trợ trong tất cả các ngôn ngữ lập trình cấp cao
+Overlay tải mô-đun theo yêu cầu (khi cần thiết)
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về sự trì trệ (thrashing)?
+Hiệu suất sử dụng CPU thấp khi xảy ra sự trì trệ
+Mô hình tập làm việc (Working set model) có thể ngăn chặn sự trì trệ
+Đó là tình huống mà tỷ lệ lỗi trang cao, thời gian phục vụ lỗi trang cao
+Thuật toán thay thế trang LRU có thể ngăn chặn sự trì trệ
+4
+
+MCQ
+Một trang bộ nhớ chứa một biến được sử dụng rất nhiều, được tải vào bộ nhớ từ lúc đầu nhưng đến lượt hiện tại thì bị loại bỏ, thì thuật toán thay thế trang là:
+LFU
+LRU
+Các phương án trên đều sai
+FIFO
+4
+
+MCQ
+Thuật toán LRU sử dụng thông tin ______ của mỗi trang.
+thời điểm đưa vào bộ nhớ
+thời điểm cuối cùng sử dụng
+trang trước và trang sau
+Tất cả các phương án trên
+2
+
+MCQ
+Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) với Bộ đệm chuyển đổi (TLB - Translation Look-aside Buffer) để dịch địa chỉ. Phát biểu nào là KHÔNG ĐÚNG?
+Một tham chiếu có dạng (p, d)
+Phải mất ít nhất một truy cập TLB và một truy cập bộ nhớ để tham chiếu (p, d)
+Luôn mất ít nhất một lần truy cập TLB và 2 lần truy cập bộ nhớ để tham chiếu (p, d)
+Địa chỉ vật lý là f * frame_size + d, trong đó f là khung tương ứng của p
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân trang (bảng trang cấp 1)?
+Địa chỉ vật lý của tham chiếu là p * frame_size + d
+Địa chỉ vật lý của tham chiếu là f * frame_size + d, trong đó f là khung tương ứng của số trang p
+Một tham chiếu có dạng (p, d)
+Cần có bảng trang để ánh xạ địa chỉ logic thành địa chỉ vật lý
+1
+
+MCQ
+Thuật toán thay thế trang tối ưu rất khó thực thi bởi vì:
+nó quá phức tạp
+nó đòi hỏi thông tin về chuỗi sử dụng trang trong tương lai
+vô cùng tốn kém
+nó đòi hỏi rất nhiều thông tin
+2
+
+MCQ
+Khi một tiến trình bắt đầu thực thi mà không có trang nào trong bộ nhớ:
+lỗi trang xảy để tải trang cần thiết vào bộ nhớ
+tiến trình không thể thực thi
+Các phương án trên đều sai
+tiến trình gây sự cố cho hệ thống
+1
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân trang (bảng trang cấp 1)?
+Số trang được lưu trữ trong các bit quan trọng nhất, trong khi offset được lưu trữ trong các bit ít quan trọng nhất
+Kích thước khung không ảnh hưởng đến hiệu suất hệ thống
+Kích thước khung ảnh hưởng đến hiệu suất hệ thống
+Thanh ghi địa chỉ được chia thành hai phần để lưu trữ số trang và offset
+3
+
+MCQ
+Trong thuật toán thay thế trang FIFO, khi một trang được thay thế nếu là
+Trang lâu nhất
+Các phương án trên đều sai
+Trang ngẫu nhiên được chọn
+Trang mới nhất
+1
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phần cứng bảo vệ địa chỉ?
+Nó trả về địa chỉ vật lý nếu tham chiếu hợp lệ
+Nó tạo ra lỗi nếu tham chiếu không hợp lệ
+Nó trả về giá trị 0 nếu tham chiếu không hợp lệ
+Nó kiểm tra tính hợp lệ của một tham chiếu
+3
+
+MCQ
+Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) với kích thước khung là 4KB; thanh ghi địa chỉ là 32 bit. Đâu là sự phân chia ĐÚNG của thanh ghi địa chỉ?
+(page-offset)=(20:12)
+(page-offset)=(22:10)
+(page-offset)=(19:13)
+(page-offset)=(21:11)
+1
+
+MCQ
+Lý do sử dụng thuật toán thay thế trang LFU là:
+một trang đã được dùng nhiều có nhiều cơ hội được sử dụng lại
+một trang ít được sử dụng có nhiều cơ hội được sử dụng lại
+vì thuật toán rất hiệu quả và tối ưu
+Tất cả các phương án trên
+1
+
+MCQ
+Tính thời gian trung bình truy cập bộ nhớ cho hệ thống có tỉ suất trúng cache là 45% khi thời gian truy cập cache là 10 ns, và thời gian truy cập bộ nhớ chính là 100 ns
+45,5 ns
+4,5 ns
+50,5 ns
+59,5 ns
+4
+
+MCQ
+Nếu thời gian truy cập bộ nhớ được ký hiệu là 'ma' và 'p' là xác suất bị lỗi trang (0 <= p <= 1), thì thời gian truy cập hiệu quả cho một bộ nhớ phân trang theo yêu cầu là:
+p x ma + (1-p) x thời gian phát sinh do lỗi trang
+(1-p) x ma + p x thời gian phát sinh do lỗi trang
+ma + thời gian phát sinh do lỗi trang
+Các phương án trên đều sai
+1

@@ -1,0 +1,595 @@
+MCQ
+Ổ đĩa có 200 trục rãnh đánh số từ 0 đến 199. Đầu đọc/ghi đang ở trục rãnh 50, nó vừa đáp ứng yêu cầu tại trục rãnh 52. Yêu cầu vào/ra các khối dữ liệu trên các trục rãnh (theo trình tự FIFO) như sau: 69, 12, 196, 80, 55, 161, 156, 103, 149, 181. Sơ đồ đường đi của đầu đọc/ghi khi sử dụng thuật toán lập lịch C-SCAN là:
+50 --> 12 --> 0 --> 55 --> 69 --> 80 --> 103 --> 149 -->156 --> 161 --> 181 -->196
+50 --> 12 --> 0 -->199 -->196 --> 181 --> 161 --> 156 -->149 --> 103 --> 80 --> 69 --> 55
+50 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196 --> 12
+50 --> 12 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+2
+
+MCQ
+Cửa ập trong một chương trình là gì?
+Lỗ hổng bảo mật trong mạng
+Các phương án trên đều sai
+Một lỗ hổng bảo mật được cho vào trong hệ thống lúc lập trình nhằm mục đích sử dụng sau này
+Một loại chương trình chống virus
+3
+
+TEXT
+Một hệ thống tệp UNIX có kích thước khối 4KB; kích thước con trỏ 4 byte; 12 con trỏ trực tiếp; 1 con trỏgián tiếp đơn; 1 con trỏ gián tiếp kép; và 1 con trỏ gián tiếp ba. Tính kích thước tệp tối đa (theo KB) nếu con trỏ gián tiếp kép được sử dụng?
+4198448
+
+MCQ
+Nếu một ổ đĩa gặp sự cố trong RAID cấp độ ___________ thì phục hồi lại dữ liệu bị mất là đơn giản nhất so với RAID ở các cấp độ khác.
+2
+1
+3
+4
+2
+
+MCQ
+Tập tin virus thường được gắn với
+Tập tin đối tượng
+Tất cả các phương án trên
+Tập tin thực thi
+Tập tin nguồn
+3
+
+TEXT
+Giả sử một đĩa có 200 trụ (cylinders) (được đánh dấu từ 0 đến 199); đầu đọc hiện đang ở trụ 53 và hướng về phía trụ 199; chuỗi các yêu cầu ổ đĩa là 98, 183, 37, 122, 14, 124, 65, 67. Giả sử thuật toán lập lịch cho ổ đĩa C-SCAN được sử dụng, hãy hiển thị thứ tự của các yêu cầu được phục vụ? (Các yêu cầu được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy).
+65,67,98,122,124,183,199,0,14,37
+
+MCQ
+Trên ổ đĩa các khối 2,3,4,5,8,9,10,11,12,13 còn trống, các khối còn lại đã được sử dụng, bit map dùng để quản lý không gian trống của khối 0 đến 15 là _____________
+1100001100001110
+0011110011111100
+0111100111110000
+1000011000000111
+2
+
+MCQ
+Mô hình ma trận truy cập để xác thực người dùng có chứa________
+Tất cả các phương án trên
+Một hàm trả về kiểu của một đối tượng
+Một danh sách các miền
+Một danh sách các đối tượng
+1
+
+MCQ
+Mục tiêu TỐT NHẤT của mirroring trong RAID (Redundant Array of Inexpensive Disks) là gì?
+Để tăng dung lượng đĩa
+Để tăng kích thước tệp
+Để tăng tốc độ vào ra (I/O speed)
+Để khôi phục dữ liệu của tệp nếu ổ đĩa bị hỏng
+4
+
+MCQ
+RAID cấp độ ___________ sử dụng chế độ phân dải dữ liệu cấp độ bit và bit chẵn lẻ cho mỗi byte.
+4
+2
+5
+3
+2
+
+MCQ
+Nếu hệ thống bị sự cố trước khi các thay đổi của một giao dịch được lưu vào log thì chúng sẽ được
+huỷ bỏ
+chuyển vào bộ nhớ trong
+lưu và thực hiện lại giao dịch
+lưu
+1
+
+MCQ
+Khó khăn của cấp phát liên tục là_______________
+Giá thành cao
+Mất nhiều thời gian
+Không hiệu quả
+Việc tìm không gian cho tập tin mới
+4
+
+TEXT
+Giả sử một hệ thống sử dụng phân bổ theo chỉ mục (1 cấp) với kích thước khối 4KB; kích thước con trỏ 4 byte. Tính kích thước tập tin tối đa (tính theo MB) mà hệ thống có thể tạo ra?
+4
+
+MCQ
+Mỗi tập tin có _______________ chứa thông tin về tập tin như quyền sở hữu, quyền truy cập, vị trí nội dung tập tin.
+Bảng chỉ mục
+Metadata
+Khối điểu khiển tiến trình
+Khối điều khiển tập tin
+4
+
+TEXT
+Một hệ thống tệp UNIX có kích thước khối 4KB; kích thước con trỏ 4 byte; 12 con trỏ trực tiếp; 1 con trỏ gián tiếp đơn; 1 con trỏ gián tiếp kép; và 1 con trỏ gián tiếp ba. Tính kích thước tệp tối đa (theo KB) khi chỉ sử dụng con trỏ trực tiếp?
+48
+
+MCQ
+VFS (hệ thống tập tin ảo) kích hoạt một số hàm của hệ thống tập tin để xử lý các yêu cầu dựa trên _______ .
+kiểu hệ thống tập tin
+kích thước
+lệnh
+nhãn thời gian
+1
+
+MCQ
+Virus đa phần (multipartite virus) thường tấn công
+Tất cả các phương án trên
+Boot sector
+Các tập tin
+Bộ nhớ
+1
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về đĩa cứng?
+Độ trễ chuyển động quay của trục ( Rotation latency) là thời gian chờ đợi để khu vực (sector) mong muốn đến đầu đọc (head)
+Tốc độ truyền (Transfer rate) là yếu tố quan trọng nhất đối với các thuật toán lập lịch cho ổ đĩa
+Thời gian tìm kiếm (Seek time) là thời gian để di chuyển đầu đọc (head) đến trụ (cylinder) mong muốn
+Tốc độ truyền (Transfer rate) là tốc độ dữ liệu giữa ổ đĩa và máy tính
+2
+
+MCQ
+Thuật toán First fit và Best fit chịu ảnh hưởng của _______________
+Hiện tượng phân mảnh ngoài
+Nạn đói
+Cả ba phương án trên
+Hiện tượng phân mảnh trong
+1
+
+MCQ
+Đoạn mã sử dụng sai mục đích được gọi là ____________
+Trộm nội bộ
+Trojan
+Các phương án trên đều sai
+Mã sửa đổi ngăn xếp
+2
+
+TEXT
+Một hệ thống sử dụng phân bổ khối chỉ mục được liên kết với kích thước khối là 2KB; kích thước con trỏ 4 byte. Giả sử một tệp có kích thước 20MB. Tính số khối chỉ mục (bắt đầu từ 0) của tệp tại vị trí 15,5 MB.
+15
+
+MCQ
+Các cuộc tấn công làm cho một máy tính hoặc mạng lưới tài nguyên không phục vụ được người dùng như dự kiến được gọi là __________
+Tấn công từ chối dịch vụ
+Tấn công giả mạo
+Tấn công nạn đói
+Tấn công đọc chậm
+1
+
+MCQ
+Một số thông tin của thư mục được lưu trên bộ nhớ trong hoặc cache để________________
+làm đầy bộ cache
+tăng tốc độ truy cập
+tăng không gian trống của bộ nhớ ngoài
+giảm không gian trống của bộ nhớ ngoài
+2
+
+MCQ
+Giả sử một hệ thống sử dụng phân bổ đĩa dạng danh sách liên kết. Đâu là lý do tại sao chúng ta không thể có quyền truy cập ngẫu nhiên?
+Vì các khối dữ liệu của một tệp không liền kề nhau
+Vì lý do bảo mật
+Vì thông tin về khối dữ liệu của tệp bị ẩn
+Vì không thể biết vị trí của khối thứ n từ khối thứ nhất
+4
+
+MCQ
+Khi các thay đổi được lưu vào log thì giao dịch được coi là ________________
+được chuyển vào bộ nhớ trong
+hoàn thành
+cập nhật
+bị lỗi
+2
+
+MCQ
+Đâu là cách một tiến trình sử dụng các cơ chế tự sinh sôi để giảm hiệu năng hệ thống?
+Sâu
+Vi rút
+Trojan
+Đe dọa
+1
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về Hệ thống tệp ảo (VFS - Virtual File System)?
+VFS có sẵn trong tất cả các hệ điều hành
+VFS ẩn việc triển khai chi tiết hệ thống tệp riêng lẻ
+VFS cho phép một hệ thống có một số hệ thống tệp khác nhau
+VFS cung cấp Giao diện lập trình ứng dụng (API - Application Programming Interface) hợp nhất cho các hệ thống tệp khác nhau
+1
+
+TEXT
+Giả sử một đĩa có 200 trụ (cylinders) (được đánh dấu từ 0 đến 199); đầu đọc hiện đang ở trụ 53 và hướng về trụ 0; chuỗi các yêu cầu ổ đĩa là 98, 183, 37, 122, 14, 124, 65, 67. Giả sử thuật toán lập lịch cho ổ đĩa SCAN được sử dụng, hãy hiển thị thứ tự của các yêu cầu được phục vụ? (Các yêu cầu được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy).
+37,14,65,67,98,122,124,183
+
+MCQ
+Mô tả ĐÚNG của thư mục là gì?
+Một thư mục là một phân vùng đĩa
+Một thư mục lưu trữ tất cả dữ liệu của các tập tin của nó
+Một thư mục thực sự là một tệp lưu trữ một phần (hoặc tất cả) thông tin về các tệp của nó
+Một thư mục lưu trữ cả FCB và dữ liệu của tệp
+3
+
+TEXT
+Một hệ thống sử dụng phân bổ đĩa dạng danh sách liên kết với kích thước khối là 2KB; kích thước con trỏ 4 byte. Giả sử một tệp có kích thước 15,5 MB. Tính chỉ số của khối (bắt đầu từ 0) của vị trí tại vị trí của tệp là 15,25KB?
+7
+
+MCQ
+Ổ đĩa có 200 trục rãnh đánh số từ 0 đến 199. Đầu đọc/ghi đang ở trục rãnh 50, nó vừa đáp ứng yêu cầu tại trục rãnh 52. Yêu cầu vào/ra các khối dữ liệu trên các trục rãnh (theo trình tự FIFO) như sau: 69, 12, 196, 80, 55, 161, 156, 103, 149, 181. Sơ đồ đường đi của đầu đọc/ghi khi sử dụng thuật toán lập lịch SSTF là:
+50 --> 12 --> 0 --> 199 --> 196 -->181 --> 161 -->156 --> 149 --> 103 --> 80 --> 69 --> 55
+50 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161--> 181--> 196 --> 12
+50 --> 12 --> 0 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196
+50 --> 12 --> 196 --> 181 --> 161--> 156 --> 149 --> 103-->80 --> 69 --> 55
+2
+
+MCQ
+Bảng ma trận truy cập toàn cục chứa________
+Miền
+Đối tượng
+Tập các quyền
+Tất cả các phương án trên
+4
+
+TEXT
+Một hệ thống sử dụng phân bổ theo chỉ mục 2 cấp với kích thước khối 4KB; kích thước con trỏ 4 byte. Tính kích thước tối đa (theo MB) của một tập tin mà hệ thống có thể tạo ra?
+4096
+
+MCQ
+Ổ đĩa có 200 trục rãnh đánh số từ 0 đến 199. Đầu đọc/ghi đang ở trục rãnh 50, nó vừa đáp ứng yêu cầu tại trục rãnh 52. Yêu cầu vào/ra các khối dữ liệu trên các trục rãnh (theo trình tự FIFO) như sau: 69, 12, 196, 80, 55, 161, 156, 103, 149, 181. Sơ đồ đường đi của đầu đọc/ghi khi sử dụng thuật toán lập lịch LOOK là:
+50 --> 12 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+50 --> 12 --> 0 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196
+50 --> 12 --> 0 --> 199 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+50 --> 12 --> 55 --> 69 --> 80 -->103 --> 149 --> 156 --> 161 --> 181 --> 196
+4
+
+MCQ
+Để bảo vệ hệ thống, một tiến trình nên được truy cập__________
+Chỉ những nguồn tài nguyên mà nó được cấp quyền
+Một số ít tài nguyên nhưng việc cấp quyền là không cần thiết
+Tất cả các nguồn tài nguyên
+Tất cả các phương án trên
+1
+
+TEXT
+Một hệ thống tệp UNIX có kích thước khối 4KB; kích thước con trỏ 4 byte; 12 con trỏ trực tiếp; 1 con trỏ gián tiếp đơn; 1 con trỏ gián tiếp kép; và 1 con trỏ gián tiếp ba.Tính số khối chỉ mục tối đa nếu con trỏ gián tiếp kép được sử dụng?
+1026
+
+MCQ
+Nguyên tắc nào mà các chương trình, người sử dụng và hệ thống chỉ được cấp đủ quyền để thực hiện nhiệm vụ của chúng?
+Nguyên tắc quyền tối thiểu
+Nguyên tắc lập lịch tiến trình
+Các phương án trên đều sai
+Nguyên tắc của hệ điều hành
+1
+
+MCQ
+Trong cấp phát liên kết, ______________________
+Cả ba phương án trên đều sai
+Tất cả các con trỏ đến các khối nằm rải rác được đặt trong một khu vực
+Mỗi tập tin được lưu trên một tập các khối liên tục trên ổ đĩa
+Mỗi tập tin là một danh sách liên kết của các khối trên ổ đĩa
+4
+
+MCQ
+Trong UNIX, chuyển đổi miền được thực hiện thông qua
+Người dùng
+Các phương án trên đều sai
+Người quản trị hệ thống
+Hệ thống tập tin
+4
+
+MCQ
+Ổ đĩa có 200 trục rãnh đánh số từ 0 đến 199. Đầu đọc/ghi đang ở trục rãnh 50, nó vừa đáp ứng yêu cầu tại trục rãnh 52. Yêu cầu vào/ra các khối dữ liệu trên các trục rãnh (theo trình tự FIFO) như sau: 69, 12, 196, 80, 55, 161, 156, 103, 149, 181. Sơ đồ đường đi của đầu đọc/ghi khi sử dụng thuật toán lập lịch SCAN là:
+50 --> 12 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+50 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196 --> 12
+50 --> 12 --> 0 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196
+50 --> 12 --> 0 -->199 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+3
+
+MCQ
+Giả sử một hệ thống sử dụng phân bổ đĩa liền kề với kích thước khối là 2KB. Một tệp có kích thước 12,3 MB. Vị trí chính xác của vị trí tệp 50,5KB là gì?
+(block index, offset)=(25, 512)
+(block index, offset)=(24, 511)
+(block index, offset)=(25, 511)
+(block index, offset)=(24, 512)
+1
+
+MCQ
+______________________ không xảy ra với cấp phát liên kết.
+Cả ba phương án trên
+Hiện tượng phân mảnh ngoài
+Nạn đói
+Hiện tượng phân mảnh trong
+2
+
+MCQ
+Khi tiến trình yêu cầu truy cập tập tin thì nó cần _______________
+Sử dụng hàm hệ thống open() và close()
+Chạy một chương trình riêng biệt khác
+Sử dụng các ngắt đặc biệt
+Gửi yêu cầu đến khối điều khiển tập tin
+1
+
+MCQ
+Miền bảo vệ của một tiến trình bao gồm
+Tên đối tượng và tập các quyền
+Tên đối tượng
+Tập các quyền
+Các phương án trên đều sai
+1
+
+MCQ
+VFS (hệ thống tập tin ảo) kích hoạt một số hàm của hệ thống tập tin để xử lý các yêu cầu dựa trên _______ .
+kích thước
+kiểu hệ thống tập tin
+lệnh
+nhãn thời gian
+2
+
+MCQ
+Đâu không phải là một cuộc tấn công, nhưng nó tìm kiếm các lỗ hổng để tấn công?
+Tái chế
+Quét cổng
+Từ chối dịch vụ
+Vi phạm truy cập bộ nhớ
+2
+
+MCQ
+FAT có cấu trúc giống như ______________________
+Danh sách liên kết
+Bảng băm
+Bảng chỉ mục
+Ngăn xếp
+1
+
+MCQ
+RAID cấp độ ___________ sử dụng chế độ phân dải dữ liệu cấp độ khối và bit chẵn lẻ cho mỗi khối và khối bit chẵn lẻ được lưu trên ổ đĩa riêng.
+2
+3
+4
+5
+3
+
+MCQ
+Đâu không phải là phương pháp cấp phát không gian trên ổ đĩa:
+liên kết
+băm
+liên tục
+chỉ mục
+2
+
+TEXT
+Một hệ thống tệp UNIX có kích thước khối 4KB; kích thước con trỏ 4 byte; 12 con trỏ trực tiếp; 1 con trỏ gián tiếp đơn; 1 con trỏ gián tiếp kép; và 1 con trỏ gián tiếp ba. Tính kích thước tập tin tối đa (theo KB) mà hệ thống có thể tạo ra?
+4299165744
+
+MCQ
+Giả sử một hệ thống sử dụng phân bổ theo chỉ mục (1 cấp) với kích thước khối 4KB; kích thước con trỏ 4 byte. Một tệp có kích thước 3MB. Đâu là vị trí chính xác của vị trí tệp tin 35KB?
+(block index, offset)=(8, 3071)
+(block index, offset)=(9, 3072)
+(block index, offset)=(8, 3072)
+(block index, offset)=(9, 3071)
+3
+
+TEXT
+Giả sử một đĩa có 200 trụ (cylinders) (được đánh dấu từ 0 đến 199); đầu đọc hiện đang ở trụ 53 và hướng về phía xi lanh 199; chuỗi các yêu cầu đĩa là 98, 183, 37, 122, 14, 124, 65, 67. Giả sử thuật toán lập lịch cho ổ đĩa C-LOOK được sử dụng, hãy hiển thị thứ tự của các yêu cầu được phục vụ? (Các yêu cầu được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy).
+65,67,98,122,124,183,14,37
+
+MCQ
+Một ổ cứng có các thông số sau: Tốc độ trục quay 700 RPM, mỗi track chứa 12 sector, mỗi sector có dung lượng 1024 byte. Tốc độ truyền dữ liệu là:
+1120 Kbps
+700 Kbps
+1024 Kbps
+800 Kbps
+1
+
+MCQ
+Trong RAID cấp độ 4, để đọc mỗi khối dữ liệu cần truy cập ___________
+chỉ một ổ đĩa
+đồng thời một số ổ đĩa
+lần lượt từng ổ đĩa một
+đồng thời tất cả các ổ đĩa
+1
+
+MCQ
+Mục tiêu TỐT NHẤT của stripping trong RAID (Redundant Array of Inexpensive Disks) là gì?
+Để tăng dung lượng đĩa
+Để khôi phục dữ liệu của tệp nếu ổ đĩa bị hỏng
+Để tăng tốc độ vào ra (I/O speed)
+Để tăng kích thước tệp
+3
+
+MCQ
+RAID cấp độ ___________ sử dụng chế độ phân dải dữ liệu cấp độ bit và bit chẵn lẻ cho mỗi byte.
+2
+3
+4
+5
+1
+
+MCQ
+Bộ kiểm tra tính nhất quán ________________ và cố sửa các lỗi không nhất quán mà nó tìm thấy.
+so sánh dữ liệu trong bộ nhớ ngoài với dữ liệu trong cache
+so sánh dữ liệu của hệ thống tạo ra với dữ liệu ra mà người dùng yêu cầu
+so sánh dữ liệu trong cấu trúc thư mục với khối dữ liệu trên ổ đĩa
+cả ba phương án trên
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về Khối điều khiển tệp (FCB - File Control Block)?
+inode trong Linux là một ví dụ về FCB
+Đây là cấu trúc dữ liệu lưu trữ thông tin cần thiết để thao tác với tệp
+Đây là cấu trúc dữ liệu lưu trữ dữ liệu của tệp
+FCB của tệp thường được lưu trữ trên đĩa (hoặc thiết bị lưu trữ)
+3
+
+MCQ
+Nếu không gian được cấp phát cho một tập tin quá ít,
+tập tin không thể mở được
+tập tin không thể mở rộng được
+tập tin sẽ không làm việc
+sẽ không có bất kỳ không gian cho dữ liệu vì khối điều khiển tập tin chiếm tất cả
+2
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về hệ thống tập tin?
+Thông tin dữ liệu meta của tệp được lưu trữ dưới dạng tiêu đề của tệp
+Các ví dụ về thông tin dữ liệu meta là: tên tệp, kích thước tệp, thời gian truy cập, thời gian sửa đổi,v.v.
+Một số thông tin dữ liệu meta của tệp được lưu trữ trong một thư mục
+Một tệp thường bao gồm hai phần: dữ liệu meta (thông tin về tệp) và dữ liệu
+1
+
+MCQ
+Trong cấp phát liên kết, thư mục chứa con trỏ trỏ đến______________________
+Tất cả các khối của tập tin
+Khối đầu tiên của tập tin
+Khối đầu tiên và cuối cùng của tập tin
+Khối cuối cùng của tập tin
+2
+
+MCQ
+_______ là một cách tiếp cận để hạn chế quyền truy cập hệ thống đối với người dùng được uỷ quyền.
+Kiểm soát truy cập dựa trên tiến trình
+Các phương án trên đều sai
+Kiểm soát truy cập dựa trên vai trò
+Kiểm soát truy cập dựa trên nhiệm vụ
+3
+
+MCQ
+Nếu tập các nguồn tài nguyên sẵn có cho một tiến trình là cố định trong suốt cuộc đời của nó thì miền của tiến trình đó là ____________
+Tĩnh
+Động
+Không phải tĩnh cũng không phải động
+Các phương án trên đều sai
+1
+
+MCQ
+Với kiểu truy cập tập tin bất kỳ, cấp phát liên tục yêu cầu ________________ truy cập để đọc khối dữ liệu trên ổ đĩa.
+đúng hai lần
+ít nhất hai lần
+cả ba phương án trên đều sai
+đúng một lần
+4
+
+MCQ
+Đoạn mã trong một phần mềm nào đó sẽ gây ra một số nguy hiểm trong một số điều kiện nhất định được gọi là ____________
+Các phương án trên đều sai
+Mã sửa đổi ngăn xếp
+Cửa sập
+Bom logic
+4
+
+MCQ
+Giả sử một hệ thống sử dụng phân bổ đĩa dạng danh sách liên kết. Đâu là cách để truy cập khối dữ liệu thứ n của tệp?
+Đọc khối 10 đầu tiên để suy ra vị trí của khối thứ n
+Đọc đệ quy khối n-1 trước đó để tìm vị trí của khối thứ n
+Đọc khối đầu tiên để suy ra vị trí của khối thứ n
+Vị trí của khối thứ n có thể được tính thông qua bản đồ
+2
+
+TEXT
+Một hệ thống sử dụng phân bổ đĩa dạng danh sách liên kết với kích thước khối là 2KB; kích thước con trỏ 4 byte. Giả sử một tệp có kích thước 15,5 MB. Tính phần offset trong khối chứa dữ liệu ở vị trí tệp 15,25KB?
+1280
+
+MCQ
+Đối với một miền, _______ là một danh sách các đối tượng cùng với các quyền cho phép các đối tượng đó.
+Danh mục khả năng
+Danh mục khả năng và danh sách truy cập
+Danh sách truy cập
+Các phương án trên đều sai
+1
+
+TEXT
+Một hệ thống tệp UNIX có kích thước khối 4KB; kích thước con trỏ 4 byte; 12 con trỏ trực tiếp; 1 con trỏ gián tiếp đơn; 1 con trỏ gián tiếp kép; và 1 con trỏ gián tiếp ba. Tính kích thước tệp tối đa (theo KB) khi con trỏ gián tiếp đơn được sử dụng?
+4144
+
+MCQ
+Trong mã hóa bất đối xứng
+Khoá mã hóa và khoá giải mã khác nhau
+Các phương án trên đều sai
+Khoá mã hóa và khoá giải mã giống nhau
+Không cần khóa để mã hóa và giải mã
+1
+
+MCQ
+Trong cấp phát chỉ mục, ______________________
+Cả ba phương án trên đều sai
+Tất cả các con trỏ đến các khối nằm rải rác được đặt trong một khu vực
+Mỗi tập tin được lưu trên một tập các khối liên tục trên ổ đĩa
+Mỗi tập tin là một danh sách liên kết của các khối trên ổ đĩa
+2
+
+MCQ
+Tập hợp các thao tác để thực thi một nhiệm vụ gọi là ______________
+một tiến trình
+mã chương trình
+một giao dịch
+một chương trình
+3
+
+MCQ
+Ổ đĩa có 200 trục rãnh đánh số từ 0 đến 199. Đầu đọc/ghi đang ở trục rãnh 50, nó vừa đáp ứng yêu cầu tại trục rãnh 52. Yêu cầu vào/ra các khối dữ liệu trên các trục rãnh (theo trình tự FIFO) như sau: 69, 12, 196, 80, 55, 161, 156, 103, 149, 181. Sơ đồ đường đi của đầu đọc/ghi khi sử dụng thuật toán lập lịch C-LOOK là:
+50 --> 12 --> 196 --> 181 --> 161 --> 156 --> 149 --> 103 --> 80 --> 69 --> 55
+50 --> 12 --> 0 --> 55 --> 69 --> 80 --> 103 --> 149 --> 156 --> 161 --> 181 -->196
+50 --> 55 --> 69--> 80 --> 103 --> 149 --> 156 --> 161 --> 181 --> 196 -->12
+50 --> 12 --> 0 --> 199 --> 196 --> 181 --> 161 --> 156 --> 149 -->103 --> 80 --> 69 --> 55
+1
+
+MCQ
+Phát sinh do con trỏ trong cấp phát chỉ mục thường ______________________ phát sinh do con trỏ trong cấp phát liên kết.
+nhỏ hơn
+tương đương
+lớn hơn
+lúc lớn hơn, lúc nhỏ hơn
+3
+
+MCQ
+Đâu là phát biểu KHÔNG ĐÚNG về phân bổ đĩa liền kề?
+Nó không hỗ trợ truy cập ngẫu nhiên
+Lãng phí không gian đĩa
+Tập tin không thể phát triển
+Nó đơn giản
+1
+
+MCQ
+Giả sử một hệ thống sử dụng phân bổ theo chỉ mục (1 cấp) với kích thước khối 4KB; kích thước con trỏ 4 byte. Một tệp có kích thước 3MB. Đâu là vị trí chính xác của vị trí tệp tin 35KB?
+(block index, offset)=(8, 3072)
+(block index, offset)=(9, 3071)
+(block index, offset)=(9, 3072)
+(block index, offset)=(8, 3071)
+1
+
+MCQ
+Nhược điểm của thư mục có cấu trúc danh sách tuyến tính là_______________
+Tìm kiếm tập tin một cách tuần tự
+Kích thước của danh sách tuyến tính trong bộ nhớ
+Không tin cậy
+Cả ba phương án trên
+1
+
+MCQ
+Phân vùng đĩa là 500GB (1GB = 1024MB, 1MB = 1024KB, …); kích thước khối là 1KB. Giả sử một hệ thống sử dụng phân bổ đĩa dạng danh sách liên kết. Kiểu dữ liệu của con trỏ là gì?
+int
+float
+double
+char
+1
+
+MCQ
+_______ là một cách tiếp cận để hạn chế quyền truy cập hệ thống đối với người dùng được uỷ quyền.
+Kiểm soát truy cập dựa trên nhiệm vụ
+Kiểm soát truy cập dựa trên vai trò
+Các phương án trên đều sai
+Kiểm soát truy cập dựa trên tiến trình
+2
+
+TEXT
+Giả sử một đĩa có 200 trụ (cylinders) (được đánh dấu từ 0 đến 199); đầu đọc hiện đang ở trụ 53; chuỗi các yêu cầu ổ đĩa là 98, 183, 37, 122, 14, 124, 65, 67. Giả sử thuật toán lập lịch cho ổ đĩa FCFS được sử dụng, tính tổng số trụ mà đầu phải di chuyển để phục vụ các yêu cầu trên?
+640
+
+MCQ
+RAID cấp độ ___________ phân bố bit chẵn lẻ và dữ liệu trên tất cả N+1 ổ đĩa thay vì lưu dữ liệu trên N ổ đĩa và bit chẵn lẻ trên một ổ đĩa riêng.
+5
+3
+2
+4
+1
+
+TEXT
+Giả sử một đĩa có 200 trụ (cylinders) (được đánh dấu từ 0 đến 199); đầu đọc hiện đang ở trụ 53; chuỗi các yêu cầu ổ đĩa là 98, 183, 37, 122, 14, 124, 65, 67. Giả sử thuật toán lập lịch cho ổ đĩa SSTF được sử dụng, tính tổng số trụ mà đầu phải di chuyển để phục vụ các yêu cầu trên?
+236

@@ -1,0 +1,37 @@
+Question,Correct
+Nhược điểm khi di chuyển tất cả tiến trình về một phía của bộ nhớ và tất cả các vùng trống về phía khác nhằm tạo một vùng trống lớn hơn trong bộ nhớ:,True
+"Một tiến trình sử dụng 5 trang A, B, C, D, E theo trình tự: A, B, C, D, A, B, E, A, B, C, D, E. Nếu sử dụng thuật toán thay thế trang LRU, số lỗi trang xảy ra khi dùng 3 frame là:",False
+Khi một chương trình truy cập một trang có ánh xạ trong không gian địa chỉ nhưng chưa được tải vào bộ nhớ vật lý thì:,True
+"Bộ phận hoán đổi (swapper) làm việc với ___________, trong khi bộ phân phân trang làm việc với _______ của một tiến trình.",True
+Hiện tượng phân mảnh ngoài xảy ra khi:,False
+Sử dụng kỹ thuật phân trang:,False
+Giải pháp cho vấn đề phân mảnh ngoài là:,False
+Tăng dung lượng RAM của máy tính thường cải thiện hiệu suất vì:,False
+"Khi cấp phát các vùng trống của bộ nhớ chính, _____________________",False
+Một tiến trình bị thashing nếu,False
+Đâu là phát biểu KHÔNG ĐÚNG về sự phân mảnh?,False
+"Một tiến trình sử dụng 5 trang 1,2,3,4,5 theo trình tự: 1,2,4,5,2,1,2,4. Nếu sử dụng thuật toán thay thế trang LRU, số lỗi trang xảy ra khi dùng 3 frame là:",False
+Đâu là phát biểu KHÔNG ĐÚNG về phân trang (bảng trang cấp 1)?,False
+Đâu là phát biểu ĐÚNG về bộ nhớ kết (associative memory)?,True
+Một hệ thống sử dụng Bộ đệm chuyển đổi (TLB - Translation Look-aside Buffer) để dịch địa chỉ trong phân trang (bảng trang cấp 1). Giả sử thời gian truy cập của TLB là a; thời gian truy cập của bộ nhớ là b; và tỷ lệ trúng của TLB là c. Thời gian truy cập hiệu quả (EAT - Effective Access Time) của hệ thống là gì?,True
+Hiện tượng phân mảnh ngoài sẽ không xảy ra khi:,False
+"Giả sử một hệ thống sử dụng thuật toán thay thế trang FIFO với 3 khung. Cho chuỗi tham chiếu: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Hãy hiển thị các trang (theo thứ tự xuất hiện) được chọn là nạn nhân bị tráo đổi?(Các trang được viết liền nhau, chỉ ngăn cách nhau bởi dấu phẩy. VD: 1,2,4,3)",False
+Bộ nhớ ảo cho phép:,True
+"Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) với kích thước khung là 4KB; bảng trang của một tiến trình là [56, 120, 3]. Địa chỉ vật lý của tham chiếu (1, 1296) là gì?",False
+Người dùng _______ tiến trình của họ đang chạy trên một hệ thống phân trang.,False
+Đâu là phát biểu KHÔNG ĐÚNG về phân bổ ưu tiên (bộ nhớ)?,False
+Thrashing làm _______ mức sử dụng CPU:,False
+Giả sử một hệ thống có RAM 4GB được phân trang kích thước khung là 1KB. Loại dữ liệu của cột khung trong bảng trang là gì?,False
+"Giả sử một hệ thống sử dụng phân trang (bảng trang cấp 1) và thời gian truy cập của bộ nhớ là 200 ms. Tính thời gian để truy cập bộ nhớ (theo ms) từ một tham chiếu (p, d)?",False
+"Giả sử một hệ thống sử dụng phân bổ bộ nhớ phân đoạn. Nội dung của bảng phân đoạn (giới hạn, cơ sở) của một tiến trình là [(1000, 1400), (400, 6300), (400, 4300), (1100, 3200), (1000, 4700)]. Tính địa chỉ vật lý của tham chiếu (1, 106)?",False
+Kỹ thuật phân trang (Paging) tăng thời gian ______.,False
+Mục đích của việc tạo ra các thuật toán thay thế trang là:,False
+Khi vùng bộ nhớ cấp phát cho một tiến trình lớn hơn một chút so với kích thước tiến trình thì:,False
+"Một tiến trình sử dụng 5 trang 1,2,3,4,5 theo trình tự: 1,2,4,5,2,1,2,4. Nếu sử dụng thuật toán thay thế trang OPT (tối ưu), số lỗi trang xảy ra khi dùng 3 frame là:",False
+"Ánh xạ bộ nhớ ảo 2GB lên bộ nhớ vật lý có 256 frame, mỗi frame có kích thước 4 KB. Kích thước mỗi đơn vị bộ nhớ là 1 byte. Số bit cần dùng để đánh địa chỉ vật lý cho bộ nhớ chính ?",False
+Thuật toán thay thế trang tối ưu:,True
+Đâu là phát biểu KHÔNG ĐÚNG về phân đoạn (trong phân bổ bộ nhớ)?,True
+"Ánh xạ bộ nhớ ảo 2GB lên bộ nhớ vật lý có 256 frame, mỗi frame có kích thước 4 KB. Kích thước mỗi đơn vị bộ nhớ là 1 byte. Số trang tối đa của một tiến trình là ?",True
+Tiến trình xảy ra Thrashing khi:,True
+"Tính số lượng lỗi trang (page fault) khi trình tự sử dụng các trang là 1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6. Giả định rằng bộ nhớ chính cấp phát cho tiến trình 4 frame, và thuật toán LRU được sử dụng.",False
+Đâu là phát biểu ĐÚNG về Đơn vị Bản đồ Bộ nhớ (MMU - Memory Map Unit)?,True
