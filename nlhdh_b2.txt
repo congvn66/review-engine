@@ -272,7 +272,7 @@ làm tăng thời gian swapping
 giảm thời gian swapping
 giảm dung lượng bộ nhớ ảo
 làm tăng dung lượng bộ nhớ vật lý cần thiết
-2
+1
 
 MCQ
 Các thuật toán thay thế phân đoạn phức tạp hơn so với các thuật toán thay thế trang vì:
@@ -760,4 +760,4 @@ p x ma + (1-p) x thời gian phát sinh do lỗi trang
 (1-p) x ma + p x thời gian phát sinh do lỗi trang
 ma + thời gian phát sinh do lỗi trang
 Các phương án trên đều sai
-1
+2
